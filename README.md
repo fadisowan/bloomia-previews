@@ -9,6 +9,6 @@ fitted in a 634×600 frame on the theme's page colour. `twilight.json` links the
 
 Simple SVG drawings shown inside the theme editor, not on the store's pages:
 
-- `options/`: one per settings group (12), its shapes with their names.
+- `options/`: one per settings group (12), one simple picture each, 640 × 116.
 - `blocks/`: one per section (60), named after the section's key.
 - `guide/`: pictures for the theme's guide.
