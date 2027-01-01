@@ -25,3 +25,23 @@ cropped and re-encoded as WebP. No people's faces, no brand marks.
 | perfume/shelf-musk.webp | https://www.pexels.com/photo/cotton-on-white-background-9702241/ |
 | perfume/shelf-gifts.webp | https://www.pexels.com/photo/gift-box-decorated-with-ribbon-bow-for-present-4397903/ |
 | common/lead-magnet.webp | https://www.pexels.com/photo/white-veil-on-a-bed-4641864/ |
+
+## Crops for the launch, occasion and look shapes
+
+Cut (and some toned darker) from the originals above, same licence:
+
+| File | Cut from |
+| --- | --- |
+| coach/launch.webp | coach/hero |
+| services/launch.webp | services/hero |
+| digital/launch.webp | digital/hero |
+| physical/launch.webp, physical/occasion-2.webp | physical/shelf-new |
+| physical/occasion-1.webp | physical/shelf-basics |
+| physical/occasion-3.webp, physical/look-3.webp | physical/shelf-best |
+| physical/occasion-4.webp, perfume/occasion-4.webp | physical/shelf-gifts |
+| physical/look-1.webp | physical/about |
+| physical/look-2.webp | physical/hero |
+| perfume/launch.webp, perfume/occasion-2.webp, perfume/look-1.webp | perfume/about |
+| perfume/occasion-1.webp, perfume/look-3.webp | perfume/hero |
+| perfume/occasion-3.webp | perfume/shelf-oud |
+| perfume/look-2.webp | perfume/shelf-rose |
